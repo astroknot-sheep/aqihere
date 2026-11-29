@@ -1,80 +1,78 @@
 {
-  "generatedAt": "2026-11-28T20:21:47.616Z",
+  "generatedAt": "2026-11-29T01:26:03.786Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
-      "count": 60,
-      "rmse": 5.370077271081476,
-      "mae": 4.713989003091443,
-      "bias": -1.9462956023053137,
-      "modelRmse": 14.113923385555603,
-      "modelMae": 13.24,
-      "legacyRmse": 5.370077271081476,
+      "count": 72,
+      "rmse": 4.281589888442577,
+      "mae": 3.8511293847065065,
+      "bias": -0.4085033324019928,
+      "modelRmse": 12.298805836340373,
+      "modelMae": 11.579166666666667,
+      "legacyRmse": 4.52964067495145,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "pm10": {
-      "count": 60,
-      "rmse": 7.0116069691530045,
-      "mae": 5.906385288094779,
-      "bias": -2.3188712662821263,
-      "modelRmse": 17.62001111426059,
-      "modelMae": 16.374166666666664,
-      "legacyRmse": 7.011606969153004,
+      "count": 72,
+      "rmse": 5.434924570498558,
+      "mae": 4.804378225431307,
+      "bias": -0.5934456366369721,
+      "modelRmse": 14.884925493412604,
+      "modelMae": 13.910416666666668,
+      "legacyRmse": 5.767050926638199,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "nitrogen_dioxide": {
-      "count": 75,
-      "rmse": 8.552952706521882,
-      "mae": 5.66266666666667,
-      "bias": -3.333333333333333,
-      "modelRmse": 8.552952706521882,
-      "modelMae": 5.66266666666667,
-      "legacyRmse": 7.766402391658636,
+      "count": 90,
+      "rmse": 4.2077012726665854,
+      "mae": 3.303888888888887,
+      "bias": -1.2527777777777778,
+      "modelRmse": 4.2077012726665854,
+      "modelMae": 3.303888888888887,
+      "legacyRmse": 4.13886160839609,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 15,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "ozone": {
-      "count": 40,
-      "rmse": 5.755727090378519,
-      "mae": 4.642900270909112,
-      "bias": 0.26803770517570885,
-      "modelRmse": 11.15851692654539,
-      "modelMae": 9.2,
-      "legacyRmse": 6.16897130408135,
+      "count": 48,
+      "rmse": 3.995584921760583,
+      "mae": 3.1421214690152937,
+      "bias": -0.05421432150910125,
+      "modelRmse": 8.358815207113187,
+      "modelMae": 6.927083333333333,
+      "legacyRmse": 4.226242539035325,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 8,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "carbon_monoxide": {
       "count": 3,
-      "rmse": 56.745778110211276,
-      "mae": 54.166666666666664,
-      "bias": -33.833333333333336,
-      "modelRmse": 56.745778110211276,
-      "modelMae": 54.166666666666664,
+      "rmse": 59.54829972383762,
+      "mae": 36.666666666666664,
+      "bias": -36.666666666666664,
+      "modelRmse": 59.54829972383762,
+      "modelMae": 36.666666666666664,
       "method": "Insufficient monitors for nested calibration; CAMS retained"
     }
   },
   "configs": {
     "pm2_5": {
       "lengthScaleKm": 15,
-      "prior": 1,
+      "prior": 0.3,
       "gain": 1,
-      "referenceOnly": true,
-      "strategy": "weighted"
+      "referenceOnly": true
     },
     "pm10": {
       "lengthScaleKm": 15,
-      "prior": 1,
+      "prior": 0.3,
       "gain": 1,
-      "referenceOnly": true,
-      "strategy": "weighted"
+      "referenceOnly": true
     },
     "nitrogen_dioxide": {
       "lengthScaleKm": 15,
