@@ -1,89 +1,90 @@
 {
-  "generatedAt": "2026-12-09T01:50:12.886Z",
+  "generatedAt": "2026-12-09T13:45:42.424Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
       "count": 72,
-      "rmse": 3.6019614301973966,
-      "mae": 2.862387982440734,
-      "bias": 1.2029457325650073,
-      "modelRmse": 8.102355196004568,
-      "modelMae": 7.471527777777774,
-      "legacyRmse": 3.601961430197397,
+      "rmse": 2.7547027675906834,
+      "mae": 2.3440390172902337,
+      "bias": 0.2823149207612218,
+      "modelRmse": 3.6405700103143186,
+      "modelMae": 2.883333333333334,
+      "legacyRmse": 2.785744622367919,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
       "holdoutHours": 6
     },
     "pm10": {
       "count": 72,
-      "rmse": 5.7373285225027075,
-      "mae": 4.615151767896238,
-      "bias": 1.1689468132692435,
-      "modelRmse": 9.522511704727208,
-      "modelMae": 8.43541666666667,
-      "legacyRmse": 5.746246547685074,
+      "rmse": 3.292495099454516,
+      "mae": 2.8940643530662253,
+      "bias": 0.3847398557220192,
+      "modelRmse": 4.269697003301289,
+      "modelMae": 3.3604166666666666,
+      "legacyRmse": 3.3389424947350195,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
       "holdoutHours": 6
     },
     "nitrogen_dioxide": {
       "count": 90,
-      "rmse": 12.749929193703174,
-      "mae": 10.838333333333335,
-      "bias": 8.67944444444445,
-      "modelRmse": 12.749929193703174,
-      "modelMae": 10.838333333333335,
-      "legacyRmse": 9.35823397743043,
+      "rmse": 5.676846040608269,
+      "mae": 4.350885675567167,
+      "bias": 0.9254749633561444,
+      "modelRmse": 5.7956952415852,
+      "modelMae": 4.384999999999999,
+      "legacyRmse": 5.574313566274985,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 15,
       "holdoutHours": 6
     },
     "ozone": {
       "count": 48,
-      "rmse": 17.534341304993468,
-      "mae": 15.53125,
-      "bias": -13.84375,
-      "modelRmse": 17.534341304993468,
-      "modelMae": 15.53125,
-      "legacyRmse": 9.562378487624986,
+      "rmse": 5.030485256790186,
+      "mae": 3.752388756176758,
+      "bias": -0.22356890589738523,
+      "modelRmse": 5.974773356928836,
+      "modelMae": 4.729166666666667,
+      "legacyRmse": 5.028324410682757,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 8,
       "holdoutHours": 6
     },
     "carbon_monoxide": {
       "count": 3,
-      "rmse": 49.0212538939319,
-      "mae": 46.166666666666664,
-      "bias": 46.166666666666664,
-      "modelRmse": 49.0212538939319,
-      "modelMae": 46.166666666666664,
+      "rmse": 120.0367999129156,
+      "mae": 111.66666666666667,
+      "bias": -111.66666666666667,
+      "modelRmse": 120.0367999129156,
+      "modelMae": 111.66666666666667,
       "method": "Insufficient monitors for nested calibration; CAMS retained"
     }
   },
   "configs": {
     "pm2_5": {
-      "lengthScaleKm": 15,
-      "prior": 1,
+      "lengthScaleKm": 30,
+      "prior": 0.3,
       "gain": 1,
-      "referenceOnly": true,
-      "strategy": "weighted"
+      "referenceOnly": true
     },
     "pm10": {
       "lengthScaleKm": 15,
-      "prior": 1,
+      "prior": 0.3,
       "gain": 1,
       "referenceOnly": true
     },
     "nitrogen_dioxide": {
       "lengthScaleKm": 15,
-      "prior": 1,
-      "gain": 0
+      "prior": 0.3,
+      "gain": 1,
+      "referenceOnly": true
     },
     "ozone": {
       "lengthScaleKm": 15,
-      "prior": 1,
-      "gain": 0
+      "prior": 0.3,
+      "gain": 1,
+      "referenceOnly": true
     },
     "sulphur_dioxide": {
       "lengthScaleKm": 15,
