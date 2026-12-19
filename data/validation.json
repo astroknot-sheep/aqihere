@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-19T01:59:54.197Z",
+  "generatedAt": "2026-12-19T07:43:22.538Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
-      "count": 92,
-      "rmse": 39.20466760665145,
-      "mae": 10.247855397077172,
-      "bias": -0.7322850021087381,
-      "modelRmse": 38.91960613973463,
-      "modelMae": 10.286543700852118,
-      "legacyRmse": 39.43520550591778,
+      "count": 93,
+      "rmse": 5.8104595756098405,
+      "mae": 4.202081391061047,
+      "bias": 0.4675965293751392,
+      "modelRmse": 9.654108887974573,
+      "modelMae": 8.739520577376208,
+      "legacyRmse": 5.843146493515567,
       "method": "Nested spatial holdout, 1 km exclusion buffer",
       "referenceCount": 0
     },
     "pm10": {
-      "count": 92,
-      "rmse": 75.18289682338592,
-      "mae": 18.21622612217203,
-      "bias": -12.590135436084749,
-      "modelRmse": 75.42929026748949,
-      "modelMae": 18.626839463482955,
-      "legacyRmse": 75.78238107154507,
+      "count": 90,
+      "rmse": 10.3699097894782,
+      "mae": 7.1676641269149295,
+      "bias": 0.6942645292939239,
+      "modelRmse": 10.93299289339283,
+      "modelMae": 8.592593234053501,
+      "legacyRmse": 10.254065474154226,
       "method": "Nested spatial holdout, 1 km exclusion buffer",
       "referenceCount": 0
     }
@@ -29,13 +29,13 @@
   "configs": {
     "pm2_5": {
       "lengthScaleKm": 15,
-      "prior": 1,
-      "gain": 0
+      "prior": 0.3,
+      "gain": 1
     },
     "pm10": {
-      "lengthScaleKm": 15,
-      "prior": 1,
-      "gain": 0
+      "lengthScaleKm": 5,
+      "prior": 0.3,
+      "gain": 1
     },
     "nitrogen_dioxide": {
       "lengthScaleKm": 15,
@@ -58,5 +58,5 @@
       "gain": 0
     }
   },
-  "historyHours": 17
+  "historyHours": 12
 }
