@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-19T13:36:15.981Z",
+  "generatedAt": "2026-12-19T17:51:18.304Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
-      "count": 92,
-      "rmse": 4.124056922910789,
-      "mae": 2.815647750637629,
-      "bias": 0.3051114883316948,
-      "modelRmse": 7.283869971225055,
-      "modelMae": 6.644932317540596,
-      "legacyRmse": 4.191412556450669,
+      "count": 93,
+      "rmse": 5.7363925450632,
+      "mae": 4.3802445455563745,
+      "bias": 0.8312083208978683,
+      "modelRmse": 9.695728778909734,
+      "modelMae": 8.643266310649803,
+      "legacyRmse": 5.729174073258781,
       "method": "Nested spatial holdout, 1 km exclusion buffer",
       "referenceCount": 0
     },
     "pm10": {
-      "count": 89,
-      "rmse": 5.87179800161343,
-      "mae": 4.007109220195022,
-      "bias": 0.48936194919609727,
-      "modelRmse": 7.581001408058138,
-      "modelMae": 6.009063200383199,
-      "legacyRmse": 6.088732322551398,
+      "count": 91,
+      "rmse": 9.274154590186795,
+      "mae": 6.852125449456366,
+      "bias": 0.8363202982668835,
+      "modelRmse": 10.008810851269443,
+      "modelMae": 8.223531079229412,
+      "legacyRmse": 9.166931505990108,
       "method": "Nested spatial holdout, 1 km exclusion buffer",
       "referenceCount": 0
     }
   },
   "configs": {
     "pm2_5": {
-      "lengthScaleKm": 15,
+      "lengthScaleKm": 5,
       "prior": 0.3,
       "gain": 1
     },
@@ -58,5 +58,5 @@
       "gain": 0
     }
   },
-  "historyHours": 8
+  "historyHours": 7
 }
