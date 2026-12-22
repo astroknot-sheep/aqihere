@@ -1,73 +1,72 @@
 {
-  "generatedAt": "2026-12-22T17:44:48.336Z",
+  "generatedAt": "2026-12-22T22:28:31.276Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
       "count": 72,
-      "rmse": 2.9401858956470193,
-      "mae": 2.4308935058813135,
-      "bias": 1.3350189217366655,
-      "modelRmse": 9.188345577112589,
-      "modelMae": 8.037500000000001,
-      "legacyRmse": 2.9401858956470197,
+      "rmse": 4.938819255667882,
+      "mae": 3.7147842193784024,
+      "bias": 0.8663630253672391,
+      "modelRmse": 30.10463523280094,
+      "modelMae": 28.643749999999997,
+      "legacyRmse": 6.234900433818937,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
       "holdoutHours": 6
     },
     "pm10": {
       "count": 72,
-      "rmse": 4.9016844963047905,
-      "mae": 4.154670585856507,
-      "bias": 1.4222470659478361,
-      "modelRmse": 9.394409537355477,
-      "modelMae": 7.956944444444442,
-      "legacyRmse": 4.9016844963047905,
+      "rmse": 7.1870048735711265,
+      "mae": 5.688625616035935,
+      "bias": 3.982874841495646,
+      "modelRmse": 30.23962632044252,
+      "modelMae": 28.57222222222221,
+      "legacyRmse": 7.187004873571127,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
       "holdoutHours": 6
     },
     "nitrogen_dioxide": {
       "count": 90,
-      "rmse": 4.430300111636052,
-      "mae": 3.662273306657977,
-      "bias": 0.6670466102406393,
-      "modelRmse": 14.105172416134758,
-      "modelMae": 13.046666666666665,
-      "legacyRmse": 4.821217705281898,
+      "rmse": 5.103925465291683,
+      "mae": 4.315615070338433,
+      "bias": 0.7081887881543607,
+      "modelRmse": 22.78888191397044,
+      "modelMae": 22.198333333333338,
+      "legacyRmse": 5.727104667657789,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 15,
       "holdoutHours": 6
     },
     "ozone": {
       "count": 48,
-      "rmse": 4.592421845774776,
-      "mae": 3.659445691056595,
-      "bias": 0.6786414304781694,
-      "modelRmse": 7.645123718205394,
-      "modelMae": 6.625,
-      "legacyRmse": 5.082810589813413,
+      "rmse": 5.381080491064171,
+      "mae": 4.56669138810373,
+      "bias": -0.9311421295499889,
+      "modelRmse": 8.494483504016003,
+      "modelMae": 6.916666666666667,
+      "legacyRmse": 5.916181060556712,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 8,
       "holdoutHours": 6
     },
     "carbon_monoxide": {
       "count": 3,
-      "rmse": 107.96604404472114,
-      "mae": 101.33333333333333,
-      "bias": 101.33333333333333,
-      "modelRmse": 107.96604404472114,
-      "modelMae": 101.33333333333333,
+      "rmse": 361.4334885793881,
+      "mae": 346,
+      "bias": 346,
+      "modelRmse": 361.4334885793881,
+      "modelMae": 346,
       "method": "Insufficient monitors for nested calibration; CAMS retained"
     }
   },
   "configs": {
     "pm2_5": {
       "lengthScaleKm": 15,
-      "prior": 1,
+      "prior": 0.3,
       "gain": 1,
-      "referenceOnly": true,
-      "strategy": "weighted"
+      "referenceOnly": true
     },
     "pm10": {
       "lengthScaleKm": 15,
@@ -99,5 +98,5 @@
       "gain": 0
     }
   },
-  "historyHours": 27
+  "historyHours": 26
 }
