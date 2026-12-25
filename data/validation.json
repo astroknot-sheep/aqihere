@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-25T00:47:39.951Z",
+  "generatedAt": "2026-12-25T07:07:22.773Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
       "count": 60,
-      "rmse": 1.6929704831285493,
-      "mae": 1.4533558548978434,
-      "bias": -0.2857509536806281,
-      "modelRmse": 7.916907013895429,
-      "modelMae": 7.744999999999996,
-      "legacyRmse": 2.0491897418703076,
+      "rmse": 2.519632331480407,
+      "mae": 1.919481169044259,
+      "bias": -0.05441107359035854,
+      "modelRmse": 5.139001199973914,
+      "modelMae": 4.573333333333332,
+      "legacyRmse": 2.445922479433747,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
       "holdoutHours": 5
     },
     "pm10": {
       "count": 60,
-      "rmse": 3.8022855753324944,
-      "mae": 3.269781282211585,
-      "bias": -0.6199074436903618,
-      "modelRmse": 9.865888201272096,
-      "modelMae": 9.228333333333335,
-      "legacyRmse": 4.258892253179518,
+      "rmse": 4.131720687360933,
+      "mae": 3.314982531713552,
+      "bias": -0.09595657687154908,
+      "modelRmse": 6.0541721151615775,
+      "modelMae": 4.724999999999997,
+      "legacyRmse": 4.076604408023429,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
       "holdoutHours": 5
     },
     "nitrogen_dioxide": {
       "count": 75,
-      "rmse": 7.602135664842257,
-      "mae": 6.197333333333332,
-      "bias": -0.04266666666666656,
-      "modelRmse": 7.602135664842257,
-      "modelMae": 6.197333333333332,
-      "legacyRmse": 7.789415043802718,
+      "rmse": 7.115555046082561,
+      "mae": 5.806746220811668,
+      "bias": 3.711885211891396,
+      "modelRmse": 8.112153433788919,
+      "modelMae": 6.487333333333334,
+      "legacyRmse": 5.0505956944888,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 15,
       "holdoutHours": 5
     },
     "ozone": {
       "count": 40,
-      "rmse": 5.412767459741189,
-      "mae": 3.743948103697008,
-      "bias": 1.5024445220849638,
-      "modelRmse": 7.498333148106984,
-      "modelMae": 5.625,
-      "legacyRmse": 5.41385058182405,
+      "rmse": 15.309497122598007,
+      "mae": 14.221057832885382,
+      "bias": 6.538673558531949,
+      "modelRmse": 17.88207901783235,
+      "modelMae": 15.5375,
+      "legacyRmse": 15.309497122598007,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 8,
       "holdoutHours": 5
     },
     "carbon_monoxide": {
       "count": 3,
-      "rmse": 18.690461025168247,
-      "mae": 18.666666666666668,
-      "bias": -18.666666666666668,
-      "modelRmse": 18.690461025168247,
-      "modelMae": 18.666666666666668,
+      "rmse": 45.16174634946409,
+      "mae": 41.833333333333336,
+      "bias": -1.1666666666666667,
+      "modelRmse": 45.16174634946409,
+      "modelMae": 41.833333333333336,
       "method": "Insufficient monitors for nested calibration; CAMS retained"
     }
   },
@@ -75,15 +75,17 @@
       "referenceOnly": true
     },
     "nitrogen_dioxide": {
-      "lengthScaleKm": 15,
-      "prior": 1,
-      "gain": 0
+      "lengthScaleKm": 5,
+      "prior": 3,
+      "gain": 0.5,
+      "referenceOnly": true
     },
     "ozone": {
-      "lengthScaleKm": 5,
-      "prior": 0.3,
+      "lengthScaleKm": 15,
+      "prior": 1,
       "gain": 1,
-      "referenceOnly": true
+      "referenceOnly": true,
+      "strategy": "weighted"
     },
     "sulphur_dioxide": {
       "lengthScaleKm": 15,
@@ -96,5 +98,5 @@
       "gain": 0
     }
   },
-  "historyHours": 26
+  "historyHours": 25
 }
