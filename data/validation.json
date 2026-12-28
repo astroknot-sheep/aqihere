@@ -1,76 +1,79 @@
 {
-  "generatedAt": "2026-12-28T02:00:30.487Z",
+  "generatedAt": "2026-12-28T09:39:07.161Z",
   "region": "Berlin region",
   "method": "Reference history uses separate chronological periods for fitting, choosing between correction methods and evaluating the result. Each target monitor and neighbours within 1 km are withheld. Sparse histories use nested spatial folds.",
   "metrics": {
     "pm2_5": {
-      "count": 60,
-      "rmse": 2.314672403026686,
-      "mae": 1.827500000000001,
-      "bias": 1.4491666666666678,
-      "modelRmse": 2.314672403026686,
-      "modelMae": 1.827500000000001,
-      "legacyRmse": 1.7145112191897722,
+      "count": 72,
+      "rmse": 0.9098338220161518,
+      "mae": 0.7388440573913531,
+      "bias": -0.07397007127099443,
+      "modelRmse": 1.7835572289357267,
+      "modelMae": 1.5020833333333337,
+      "legacyRmse": 0.9713642634094743,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "pm10": {
-      "count": 60,
-      "rmse": 2.5146653190169594,
-      "mae": 1.9891666666666672,
-      "bias": 1.4425000000000003,
-      "modelRmse": 2.5146653190169594,
-      "modelMae": 1.9891666666666672,
-      "legacyRmse": 2.2672240203136895,
+      "count": 72,
+      "rmse": 1.5882109609192532,
+      "mae": 1.3316412016697496,
+      "bias": -0.2569668910687525,
+      "modelRmse": 2.453568829277059,
+      "modelMae": 2.055555555555556,
+      "legacyRmse": 1.588210960919253,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 12,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "nitrogen_dioxide": {
-      "count": 75,
-      "rmse": 3.978232438324002,
-      "mae": 3.1173333333333333,
-      "bias": -0.31866666666666654,
-      "modelRmse": 3.978232438324002,
-      "modelMae": 3.1173333333333333,
-      "legacyRmse": 4.225480652465146,
+      "count": 90,
+      "rmse": 5.326148806699932,
+      "mae": 3.716111111111111,
+      "bias": -2.281666666666666,
+      "modelRmse": 5.326148806699932,
+      "modelMae": 3.716111111111111,
+      "legacyRmse": 5.040190751009824,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 15,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "ozone": {
-      "count": 40,
-      "rmse": 4.513130278526802,
-      "mae": 3.674959268495462,
-      "bias": -0.8945849942545694,
-      "modelRmse": 8.05682940119747,
-      "modelMae": 6.725,
-      "legacyRmse": 5.0418095688925115,
+      "count": 48,
+      "rmse": 4.651009648457611,
+      "mae": 3.620099719824054,
+      "bias": 0.020321079421019128,
+      "modelRmse": 8.364109835083068,
+      "modelMae": 6.583333333333333,
+      "legacyRmse": 4.804373155948988,
       "method": "Later-hour reference holdout with each target station and its 1 km neighbours excluded",
       "referenceCount": 8,
-      "holdoutHours": 5
+      "holdoutHours": 6
     },
     "carbon_monoxide": {
       "count": 3,
-      "rmse": 38.21539829266034,
-      "mae": 38.166666666666664,
-      "bias": -38.166666666666664,
-      "modelRmse": 38.21539829266034,
-      "modelMae": 38.166666666666664,
+      "rmse": 71.63507055439628,
+      "mae": 56.833333333333336,
+      "bias": -56.833333333333336,
+      "modelRmse": 71.63507055439628,
+      "modelMae": 56.833333333333336,
       "method": "Insufficient monitors for nested calibration; CAMS retained"
     }
   },
   "configs": {
     "pm2_5": {
-      "lengthScaleKm": 15,
-      "prior": 1,
-      "gain": 0
+      "lengthScaleKm": 5,
+      "prior": 0.3,
+      "gain": 1,
+      "referenceOnly": true
     },
     "pm10": {
       "lengthScaleKm": 15,
       "prior": 1,
-      "gain": 0
+      "gain": 1,
+      "referenceOnly": true,
+      "strategy": "weighted"
     },
     "nitrogen_dioxide": {
       "lengthScaleKm": 15,
@@ -94,5 +97,5 @@
       "gain": 0
     }
   },
-  "historyHours": 27
+  "historyHours": 26
 }
